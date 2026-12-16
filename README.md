@@ -1,33 +1,28 @@
-# Kieran
+# Kieran Zhang
 
-I build coding agents and tools for developers.
+<img src="assets/profile-projects/indigo-header.svg" alt="" width="960">
 
-[kieran.build](https://kieran.build) · [X](https://x.com/ninthbit_ai)
+I build coding agents, developer tools, and small apps that fit into everyday workflows.
 
-## What I'm building
+[Website](https://kieran.build) · [X](https://x.com/ninthbit_ai) · [GitHub repositories](https://github.com/bubbleptr?tab=repositories)
 
-- **[PiNomad](https://github.com/bubbleptr/pinomad)** — Run a coding agent on your own machine. Pick up the same session from your Mac, iPhone, or browser.
-- **[Pi Index](https://piindex.dev)** — Find extensions, themes, and guides for the Pi Coding Agent. [View the GitHub repository](https://github.com/bubbleptr/awesome-pi).
+## Projects
+
+| Preview | Project | What it does | How it works |
+| --- | --- | --- | --- |
+| <img src="assets/profile-projects/pinomad.webp" alt="PiNomad project preview" width="220"> | [PiNomad](https://github.com/bubbleptr/pinomad) | Continue a self-hosted coding session across devices. | Pi Durable checkpoints each run; clients connect to the same host over an end-to-end encrypted channel. |
+| <img src="assets/profile-projects/pace.webp" alt="Pace project preview" width="220"> | [Pace](https://github.com/bubbleptr/pace) | A desktop GUI for the Pi coding agent. | Turns Pi’s session log into a visual timeline with per-turn token and cost breakdowns. |
+| <img src="assets/profile-projects/pi-index.webp" alt="Pi Index project preview" width="220"> | [Pi Index](https://piindex.dev) | A searchable, bilingual directory of Pi extensions, themes, skills, and prompts. | Renders a community-editable repository as a filterable catalog with copy-to-install commands. [Source](https://github.com/bubbleptr/awesome-pi) |
+| <img src="assets/profile-projects/voily.webp" alt="Voily project preview" width="220"> | [Voily](https://github.com/bubbleptr/Voily) | A macOS menu bar app that turns speech into polished text at the cursor. | A keyboard shortcut starts dictation; a rewrite pass cleans up the transcription before insertion. |
+| <img src="assets/profile-projects/subworth.webp" alt="SubWorth project preview" width="220"> | [SubWorth](https://subworth.vercel.app) | An open benchmark for the API-equivalent value of AI coding subscriptions. | Samples observed usage locally and values it at published API rates. The method is still being validated. |
+
+## Recent work
+
+- [PiNomad v0.20.0](https://github.com/bubbleptr/pinomad/releases/tag/v0.20.0) · Nov 20, 2026
 
 ## Open source contributions
 
-- [**facebook/astryx**](https://github.com/facebook/astryx) — three confirmed UI bugs with minimal reproductions ([#4830](https://github.com/facebook/astryx/issues/4830), [#4833](https://github.com/facebook/astryx/issues/4833), [#4834](https://github.com/facebook/astryx/issues/4834)), all fixed upstream within days
-
-<details>
-<summary>Other projects</summary>
-
-| Project | Description |
-| --- | --- |
-| [**PiGUI**](https://github.com/BubblePtr/PiGUI) | The missing GUI for the Pi coding agent — session replay, traces, cost truth. Electron + React |
-| [**Voily**](https://github.com/BubblePtr/Voily) | Native macOS voice dictation app with local MLX-powered ASR |
-| [**AgentHuntify**](https://github.com/BubblePtr/AgentHuntify) | AI Agent technology directory — Bun, TanStack Start, Cloudflare Workers |
-| [**LawTriage**](https://github.com/BubblePtr/LawTriage) | AI-powered outbound triage demo for law firms — real-time voice agent with OpenAI ASR/LLM/TTS |
-| [**concerto**](https://github.com/BubblePtr/concerto) | Open-source Rust port of OpenAI's Symphony |
-| [**gtrboard**](https://github.com/BubblePtr/gtrboard) | AI-native content curation workbench — discover & evaluate GitHub Trending projects with LLMs |
-| [**MindBack**](https://github.com/BubblePtr/MindBack) | Open-source attention tracker — Rust + Tauri |
-| [**VibeBar**](https://github.com/BubblePtr/VibeBar) | Native macOS menu bar app to track AI coding tool usage |
-
-</details>
+- [facebook/astryx](https://github.com/facebook/astryx): reported three UI issues with minimal repros, [#4830](https://github.com/facebook/astryx/issues/4830), [#4833](https://github.com/facebook/astryx/issues/4833), and [#4834](https://github.com/facebook/astryx/issues/4834).
 
 <details>
 <summary>Tech stack</summary>
@@ -45,8 +40,6 @@ _GitHub Linguist bytes from active repositories · refreshed 2026-08-12._
 | MDX | 1.3% | ZenBlog |
 | Astro | 1.3% | ZenBlog |
 <!-- TECH_STACK_END -->
-
-<sub>Refreshed by `scripts/update_tech_stack.sh`.</sub>
 
 </details>
 
