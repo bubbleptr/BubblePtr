@@ -1,20 +1,23 @@
-<div align="center">
+# Kieran
 
-<img src="assets/banner.svg" alt="Kieran — Build useful things. Share what works. Keep compounding." width="100%" />
+I build coding agents and tools for developers.
 
-**[kieran.build](https://kieran.build)** · [𝕏 @ninthbit_ai](https://twitter.com/ninthbit_ai) · [oldmeatovo@gmail.com](mailto:oldmeatovo@gmail.com)
+[kieran.build](https://kieran.build) · [X](https://x.com/ninthbit_ai)
 
-</div>
+## What I'm building
 
-Full-stack AI indie hacker · former developer-tools engineer at Big Tech.
+- **[PiNomad](https://github.com/bubbleptr/pinomad)** — Run a coding agent on your own machine. Pick up the same session from your Mac, iPhone, or browser.
+- **[Pi Index](https://piindex.dev)** — Find extensions, themes, and guides for the Pi Coding Agent. [View the GitHub repository](https://github.com/bubbleptr/awesome-pi).
 
-I build at the intersection of AI and developer tooling — agents, automation, voice, and open source. Full-time indie since June 2026.
+## Open source contributions
 
-## Featured Projects
+- [**facebook/astryx**](https://github.com/facebook/astryx) — three confirmed UI bugs with minimal reproductions ([#4830](https://github.com/facebook/astryx/issues/4830), [#4833](https://github.com/facebook/astryx/issues/4833), [#4834](https://github.com/facebook/astryx/issues/4834)), all fixed upstream within days
+
+<details>
+<summary>Other projects</summary>
 
 | Project | Description |
 | --- | --- |
-| [**awesome-pi**](https://github.com/BubblePtr/awesome-pi) ![GitHub stars](https://img.shields.io/github/stars/BubblePtr/awesome-pi?style=flat-square&label=%E2%AD%90&color=8b949e) | Curated list of Pi Coding Agent extensions, themes, skills, and community resources |
 | [**PiGUI**](https://github.com/BubblePtr/PiGUI) | The missing GUI for the Pi coding agent — session replay, traces, cost truth. Electron + React |
 | [**Voily**](https://github.com/BubblePtr/Voily) | Native macOS voice dictation app with local MLX-powered ASR |
 | [**AgentHuntify**](https://github.com/BubblePtr/AgentHuntify) | AI Agent technology directory — Bun, TanStack Start, Cloudflare Workers |
@@ -24,19 +27,10 @@ I build at the intersection of AI and developer tooling — agents, automation, 
 | [**MindBack**](https://github.com/BubblePtr/MindBack) | Open-source attention tracker — Rust + Tauri |
 | [**VibeBar**](https://github.com/BubblePtr/VibeBar) | Native macOS menu bar app to track AI coding tool usage |
 
-## Upstream Contributions
+</details>
 
-- [**facebook/astryx**](https://github.com/facebook/astryx) — three confirmed UI bugs with minimal reproductions ([#4830](https://github.com/facebook/astryx/issues/4830), [#4833](https://github.com/facebook/astryx/issues/4833), [#4834](https://github.com/facebook/astryx/issues/4834)), all fixed upstream within days
-
-## Current Focus
-
-- 🚀 Shipping AI-native products and tools, full-time
-- 🧩 Building [PiGUI](https://github.com/BubblePtr/PiGUI) in the open, together with the Pi community
-- 🎬 Daily short-form videos recommending open source projects on X
-- ✍️ Writing about AI engineering, indie dev, and systems thinking at [kieran.build](https://kieran.build)
-- 🧪 Experimenting with multi-agent collaboration, voice agents, and LLM observability
-
-## Tech Stack
+<details>
+<summary>Tech stack</summary>
 
 <!-- TECH_STACK_START -->
 _GitHub Linguist bytes from active repositories · refreshed 2026-08-12._
@@ -54,8 +48,6 @@ _GitHub Linguist bytes from active repositories · refreshed 2026-08-12._
 
 <sub>Refreshed by `scripts/update_tech_stack.sh`.</sub>
 
-<div align="center">
+</details>
 
-<sub>Build useful things. Share what works. Keep compounding.</sub>
-
-</div>
+> 天行健，君子以自强不息。
