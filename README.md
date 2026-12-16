@@ -5,9 +5,9 @@
   </picture>
 </p>
 
-I’m **Kieran**. I went independent in June 2026 after building developer tools in Big Tech. Now I build open-source tools that let me start a coding task at my desk and check on it from the train.
+I’m **Kieran**, an **independent product builder**. I used to build developer tools in Big Tech. Now I design and ship open-source apps for coding agents. With [PiNomad](https://github.com/bubbleptr/pinomad), I can start a task at my desk and check on it from the train.
 
-[**kieran.build**](https://kieran.build) · [@ninthbit_ai](https://x.com/ninthbit_ai) · [Email](mailto:oldmeatovo@gmail.com) · [中文](https://kieran.build/zh/)
+**Open to work** · [Email me](mailto:oldmeatovo@gmail.com) · [kieran.build](https://kieran.build) · [@ninthbit_ai](https://x.com/ninthbit_ai) · [中文](https://kieran.build/zh/)
 
 ## Recent projects
 
