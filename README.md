@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-I’m **Kieran**, an **independent product builder**. I used to build developer tools in Big Tech. Now I design and ship open-source apps for coding agents. With [PiNomad](https://github.com/bubbleptr/pinomad), I can start a task at my desk and check on it from the train.
+I’m **Kieran**, an **independent product builder**. I used to build developer tools in Big Tech. Now I design and ship open-source apps for coding agents. I want to make things that are as beautiful as they are useful.
 
 **Open to work** · [Email me](mailto:oldmeatovo@gmail.com) · [kieran.build](https://kieran.build) · [@ninthbit_ai](https://x.com/ninthbit_ai) · [中文](https://kieran.build/zh/)
 
