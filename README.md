@@ -1,61 +1,82 @@
-<div align="center">
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner.svg#still">
+    <img src="assets/banner.svg" alt="Kieran Zhang — a cat watches the evening train by the sea" width="100%">
+  </picture>
+</p>
 
-<img src="assets/banner.svg" alt="Kieran — Build useful things. Share what works. Keep compounding." width="100%" />
+I’m **Kieran**. I went independent in June 2026 after building developer tools in Big Tech. Now I build open-source tools that let me start a coding task at my desk and check on it from the train.
 
-**[kieran.build](https://kieran.build)** · [𝕏 @ninthbit_ai](https://twitter.com/ninthbit_ai) · [oldmeatovo@gmail.com](mailto:oldmeatovo@gmail.com)
+[**kieran.build**](https://kieran.build) · [@ninthbit_ai](https://x.com/ninthbit_ai) · [Email](mailto:oldmeatovo@gmail.com) · [中文](https://kieran.build/zh/)
 
-</div>
+## Recent projects
 
-Full-stack AI indie hacker · former developer-tools engineer at Big Tech.
+<a href="https://github.com/bubbleptr/domo"><img align="left" width="48" alt="Domo repository" src="assets/projects/domo.svg"></a> [**Domo**](https://github.com/bubbleptr/domo) &nbsp; `Rust` `Rune` `Bun`\
+On Dec 15, I [open-sourced](https://github.com/bubbleptr/domo/pull/160) my Mac app for [assigning tasks](https://github.com/bubbleptr/domo/blob/main/docs/screenshots/tasks.png) to Pi and Codex from [one chat](https://github.com/bubbleptr/domo/blob/main/docs/screenshots/chat.png).
 
-I build at the intersection of AI and developer tooling — agents, automation, voice, and open source. Full-time indie since June 2026.
+<a href="https://github.com/bubbleptr/pinomad"><img align="left" width="48" alt="PiNomad repository" src="assets/projects/pinomad.svg"></a> [**PiNomad**](https://github.com/bubbleptr/pinomad) &nbsp; `TypeScript` `Swift`\
+Control [one self-hosted agent](https://pinomad.si/docs/) from [Mac, iPhone or the web](https://github.com/bubbleptr/pinomad/blob/main/docs/assets/demo.jpg). [v0.20.0 release notes](https://github.com/bubbleptr/pinomad/releases/tag/v0.20.0)
 
-## Featured Projects
+<a href="https://github.com/bubbleptr/awesome-pi"><img align="left" width="48" alt="Pi Index repository" src="assets/projects/pi-index.svg"></a> [**Pi Index**](https://github.com/bubbleptr/awesome-pi) &nbsp; `Astro` `TypeScript`\
+Explore [200+ Pi resources](https://piindex.dev/) and [compare extensions](https://piindex.dev/guides/) in English or [Chinese](https://piindex.dev/zh/).
 
-| Project | Description |
-| --- | --- |
-| [**awesome-pi**](https://github.com/BubblePtr/awesome-pi) ![GitHub stars](https://img.shields.io/github/stars/BubblePtr/awesome-pi?style=flat-square&label=%E2%AD%90&color=8b949e) | Curated list of Pi Coding Agent extensions, themes, skills, and community resources |
-| [**PiGUI**](https://github.com/BubblePtr/PiGUI) | The missing GUI for the Pi coding agent — session replay, traces, cost truth. Electron + React |
-| [**Voily**](https://github.com/BubblePtr/Voily) | Native macOS voice dictation app with local MLX-powered ASR |
-| [**AgentHuntify**](https://github.com/BubblePtr/AgentHuntify) | AI Agent technology directory — Bun, TanStack Start, Cloudflare Workers |
-| [**LawTriage**](https://github.com/BubblePtr/LawTriage) | AI-powered outbound triage demo for law firms — real-time voice agent with OpenAI ASR/LLM/TTS |
-| [**concerto**](https://github.com/BubblePtr/concerto) | Open-source Rust port of OpenAI's Symphony |
-| [**gtrboard**](https://github.com/BubblePtr/gtrboard) | AI-native content curation workbench — discover & evaluate GitHub Trending projects with LLMs |
-| [**MindBack**](https://github.com/BubblePtr/MindBack) | Open-source attention tracker — Rust + Tauri |
-| [**VibeBar**](https://github.com/BubblePtr/VibeBar) | Native macOS menu bar app to track AI coding tool usage |
+<a href="https://github.com/bubbleptr/aoa"><img align="left" width="48" alt="aoa repository" src="assets/projects/aoa.svg"></a> [**aoa**](https://github.com/bubbleptr/aoa) &nbsp; `Bun` `SQLite` &nbsp; [v0.3.0](https://www.npmjs.com/package/@aoa-dev/sdk/v/0.3.0)\
+The SDK behind Domo lets agents pause for [MCP approvals](https://github.com/bubbleptr/aoa/pull/3) and resume after a crash.
 
-## Upstream Contributions
+<a href="https://github.com/bubbleptr/vpsgogo"><img align="left" width="48" alt="VPSGoGo repository" src="assets/projects/vpsgogo.svg"></a> [**VPSGoGo**](https://github.com/bubbleptr/vpsgogo) &nbsp; `Go` `macOS`\
+[Set up monitoring in bulk](https://github.com/bubbleptr/vpsgogo/pull/28) and get [renewal reminders](https://github.com/bubbleptr/vpsgogo/pull/6) for your servers.
 
-- [**facebook/astryx**](https://github.com/facebook/astryx) — three confirmed UI bugs with minimal reproductions ([#4830](https://github.com/facebook/astryx/issues/4830), [#4833](https://github.com/facebook/astryx/issues/4833), [#4834](https://github.com/facebook/astryx/issues/4834)), all fixed upstream within days
+<a href="https://github.com/bubbleptr/dureview"><img align="left" width="48" alt="dureview repository" src="assets/projects/dureview.svg"></a> [**dureview**](https://github.com/bubbleptr/dureview) &nbsp; `Node.js` `Pi Durable`\
+Type `/dureview` on a PR for a [self-hosted](https://github.com/bubbleptr/dureview#install) code review with inline findings.
 
-## Current Focus
+## Open source contributions
 
-- 🚀 Shipping AI-native products and tools, full-time
-- 🧩 Building [PiGUI](https://github.com/BubblePtr/PiGUI) in the open, together with the Pi community
-- 🎬 Daily short-form videos recommending open source projects on X
-- ✍️ Writing about AI engineering, indie dev, and systems thinking at [kieran.build](https://kieran.build)
-- 🧪 Experimenting with multi-agent collaboration, voice agents, and LLM observability
+I reproduced four bugs and traced each one to its cause. The maintainers merged fixes for all four.
 
-## Tech Stack
+**[Rune](https://github.com/anomalyco/rune) · macOS text input**\
+Pinyin users got an ASCII comma instead of a full-width Chinese comma. I traced it to `winit` dropping punctuation outside active text composition. [Report&nbsp;#1239](https://github.com/anomalyco/rune/issues/1239) → [Fix&nbsp;#1546](https://github.com/anomalyco/rune/pull/1546)
+
+**[Astryx](https://github.com/meta/astryx) · Meta’s design system**
+
+- [Grouped tool calls](https://github.com/meta/astryx/issues/4830) clipped the hover highlight by 4 px per side. [Minimal repro](https://github.com/meta/astryx/issues/4830#issuecomment-5227120787) → [Fix&nbsp;#4858](https://github.com/meta/astryx/pull/4858)
+- [The neutral theme](https://github.com/meta/astryx/issues/4833) rounded square corners by setting `--radius-none` to `0.25rem`. [Fix&nbsp;#4856](https://github.com/meta/astryx/pull/4856)
+- [The scroll button](https://github.com/meta/astryx/issues/4834) showed its screen reader label as visible text. [Fix&nbsp;#4854](https://github.com/meta/astryx/pull/4854)
+
+## Selected writing
+
+- [How I configure Pi](https://kieran.build/blog/pi-agent-config-guide/) · [中文版](https://kieran.build/zh/blog/pi-agent-config-guide/)
+- [Four lessons from building a Figma-to-code agent](https://kieran.build/blog/agentic-4-pitfalls/) · [中文版](https://kieran.build/zh/blog/agentic-4-pitfalls/)
+- [独立开发周报 #3 · 我的多 Agent 工作流](https://kieran.build/zh/blog/indie-dev-weekly-03/)
+
+<details>
+<summary><strong>More projects</strong> · 7 tools and demos</summary>
+
+- [**Pace**](https://github.com/bubbleptr/pace) · Replay Pi sessions, inspect costs per turn and [attach annotated browser screenshots](https://github.com/bubbleptr/pace/releases/tag/v0.3.0) to prompts.
+- [**Voily**](https://github.com/bubbleptr/Voily) · Dictate on macOS with on-device speech recognition and optional Chinese-to-English translation.
+- [**VibeBar**](https://github.com/bubbleptr/VibeBar) · Check Codex and Kimi usage in the macOS menu bar.
+- [**concerto**](https://github.com/bubbleptr/concerto) · A Rust port of OpenAI’s Symphony.
+- [**MindBack**](https://github.com/bubbleptr/MindBack) · Track attention on the desktop with Rust and Tauri.
+- [**LawTriage**](https://github.com/bubbleptr/LawTriage) · A voice agent demo for law firms that make intake calls.
+- [**gtrboard**](https://github.com/bubbleptr/gtrboard) · Turn GitHub Trending discoveries into short video ideas.
+
+</details>
+
+<details>
+<summary><strong>Languages</strong> · GitHub Linguist</summary>
 
 <!-- TECH_STACK_START -->
-_GitHub Linguist bytes from active repositories · refreshed 2026-08-12._
+_GitHub Linguist · 14 public repositories · 2026-12-16 · languages ≥1% by bytes._
 
-| Language | Share | Key Repos |
+| Language | Share | Top repos |
 | --- | ---: | --- |
-| TypeScript | 60.7% | PiGUI, AgentHuntify, LawTriage, gtrboard |
-| Swift | 21.3% | Voily, VibeBar |
-| Rust | 7.1% | concerto, MindBack |
-| CSS | 4.4% | AgentHuntify, Voily, PiGUI, ZenBlog |
-| Python | 1.3% | gtrboard, MindBack, Voily |
-| MDX | 1.3% | ZenBlog |
-| Astro | 1.3% | ZenBlog |
+| TypeScript | 67.4% | pinomad, pace, dureview, aoa |
+| Swift | 12.8% | pinomad, Voily, VibeBar, pace |
+| Rust | 11.7% | pinomad, domo, concerto, MindBack |
+| Go | 2.7% | vpsgogo |
+| CSS | 1.8% | pinomad, pace, awesome-pi, ZenBlog |
+| MDX | 1.1% | pinomad, ZenBlog |
 <!-- TECH_STACK_END -->
 
-<sub>Refreshed by `scripts/update_tech_stack.sh`.</sub>
+<sub>Calculated by [update_tech_stack.sh](scripts/update_tech_stack.sh).</sub>
 
-<div align="center">
-
-<sub>Build useful things. Share what works. Keep compounding.</sub>
-
-</div>
+</details>

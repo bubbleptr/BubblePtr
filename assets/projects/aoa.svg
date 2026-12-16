@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" shape-rendering="crispEdges">
+  <title>aoa · agent inbox</title>
+  <path fill="#282041" d="M4 8h16v1h1v3h1v3h1v6h-1v1H2v-1H1v-6h1v-3h1V9h1z"/>
+  <path fill="#9b7be8" d="M4 10h16v3h1v3h1v4h-1v1H3v-1H2v-4h1v-3h1z"/>
+  <path fill="#483c8b" d="M5 10h14v2h1v3h-5v2H9v-2H4v-3h1z"/>
+  <path fill="#d9bfff" d="M2 15h7v2H8v-1H3v4H2zM9 17h6v1H9zM15 15h7v1h-6v1h-1z"/>
+  <path fill="#604ea9" d="M5 20h16v-4h1v5H3v-1z"/>
+  <path fill="#332048" d="M12 1h6v2h-1v2h-1v1h3v2h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-2v-3h1v-2H7V8h1V6h1V4h1V3h1V2h1z"/>
+  <path fill="#ffad49" d="M12 2h5v1h-1v2h-1v2h3v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v-3h1V9H8V8h1V6h1V4h1V3h1z"/>
+  <path fill="#fff593" d="M12 2h3v1h-1v2h-1v2h3v1h-1v1h-1v1h-1V8H9V7h1V5h1V3h1z"/>
+</svg>

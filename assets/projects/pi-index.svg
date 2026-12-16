@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" shape-rendering="crispEdges">
+  <title>Pi Index · reference books</title>
+  <path fill="#30204a" d="M5 3h15v2h-1v3h1v1h2v2h1v3h-1v1h-1v1h-1v4h1v2H4v-1H2v-1H1v-5h1v-1h1v-1h1v-3H3V9H2V5h1V4h2z"/>
+  <path fill="#7558b8" d="M4 15h16v1h-2v4h2v1H4v-1H3v-1H2v-2h1v-1h1z"/>
+  <path fill="#c6a4ff" d="M4 15h15v1H4v3H3v-3h1z"/>
+  <path fill="#258da8" d="M4 10h16v1h1v1h1v2H4z"/>
+  <path fill="#62ebd4" d="M7 10h13v1H7zM19 11h2v2h-2z"/>
+  <path fill="#e6656c" d="M5 4h14v1h-2v3h2v1H4V8H3V5h2z"/>
+  <path fill="#ffad7e" d="M5 4h13v1H5v2H4V5h1z"/>
+  <path fill="#ffedbd" d="M8 5h10v3H8V7H7V6h1zM5 11h11v3H5zM7 16h12v4H7v-1H6v-2h1z"/>
+  <path fill="#c79693" d="M8 7h7v1H8zM5 13h9v1H5zM7 19h11v1H7zM10 17h9v1h-9z"/>
+  <path fill="#ab305b" d="M13 16h3v6h-1v-1h-1v1h-1z"/>
+  <path fill="#ff715f" d="M13 16h2v4h-2z"/>
+</svg>

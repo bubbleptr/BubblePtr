@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" shape-rendering="crispEdges">
+  <title>PiNomad · travel pack</title>
+  <path fill="#341d46" d="M10 1h5v1h1v2h2v1h1v2h1v5h2v1h1v6h-1v1h-2v1h-2v1H5v-1H3v-1H2v-7h1v-1h1V7h1V5h1V4h3V2h1z"/>
+  <path fill="#ffce72" d="M10 2h5v2h-1V3h-3v1h-1z"/>
+  <path fill="#a54654" d="M6 6h12v1h1v13h-2v1H6v-1H5V7h1zM3 13h1v6H3zM20 13h2v6h-2z"/>
+  <path fill="#f5804c" d="M6 6h12v5H6zM5 11h12v8H5zM7 5h10v1H7zM20 14h2v3h-2z"/>
+  <path fill="#ffb952" d="M7 5h8v1h2v4H6V6h1zM6 12h9v1H6z"/>
+  <path fill="#ffeb99" d="M7 5h7v1H7zM6 6h1v3H6zM5 12h1v6H5z"/>
+  <path fill="#58304d" d="M5 10h13v1h-1v1H7v-1H5zM7 14h9v1h1v4h-1v1H7v-1H6v-4h1zM10 9h3v4h-3z"/>
+  <path fill="#ffe2a0" d="M10 9h3v2h-3z"/>
+  <path fill="#49babd" d="M7 15h9v4H7z"/>
+  <path fill="#a7f5d7" d="M7 15h8v1H7zM7 16h1v2H7z"/>
+  <path fill="#376281" d="M13 16h3v3h-2v-2h-1z"/>
+</svg>
